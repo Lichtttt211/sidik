@@ -1,0 +1,13 @@
+ultralytics
+easyocr
+roboflow
+albumentations
+opencv-python-headless
+tensorflow
+torch
+numpy
+pandas
+matplotlib
+Pillow
+PyYAML
+jupyter

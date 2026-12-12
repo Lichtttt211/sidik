@@ -1,0 +1,27 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Model Weights & Datasets (large generated artifacts)
+*.pt
+*.pth
+*.h5
+*.keras
+runs/
+datasets/
+data/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
